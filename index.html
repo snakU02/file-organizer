@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Simple File Organizer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="static/main.css">
+    <link rel="stylesheet" href="static/button.css">
+    <link rel="stylesheet" href="static/fileList.css">
+    <link rel="stylesheet" href="static/general.css">
+    <!-- JSZip library (optional) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+
+</head>
+
+<body>
+    <div class="logo-title"><img src="icons/file-organizer-high-resolution-logo-transparent.png" class="icon">
+        <h1>Simple File Organizer</h1>
+    </div>
+
+
+    <!-- File Upload Section -->
+    <div class="file-upload">
+        <label for="fileInput" class="upload-box">
+            <div class="upload-content">
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+                <p>Click to upload or drag files here</p>
+                <span>Supports multiple files</span>
+            </div>
+        </label>
+        <input type="file" id="fileInput" multiple>
+    </div>
+
+    <!-- File preview -->
+    <div id="fileList"></div>
+
+    <!-- Organize button -->
+    <div class="organizeBtn">
+        <button id="organizeBtn">Organize Files</button>
+    </div>
+
+    <!-- Sections -->
+    <div class="container">
+        <div class="file-section" data-type="photos">
+            <h3>Photos</h3>
+        </div>
+
+        <div class="file-section" data-type="videos">
+            <h3>Videos</h3>
+        </div>
+
+        <div class="file-section" data-type="musics">
+            <h3>Musics</h3>
+        </div>
+
+        <div class="file-section" data-type="documents">
+            <h3>Documents</h3>
+        </div>
+
+        <div class="file-section" data-type="programs">
+            <h3>Programs</h3>
+        </div>
+
+        <div class="file-section" data-type="archives">
+            <h3>Archives</h3>
+        </div>
+
+        <div class="file-section" data-type="others">
+            <h3>Others</h3>
+        </div>
+    </div>
+    <div class="file-output-container js-output-container"></div>
+
+
+    <script type="module" src="scripts/script.js"></script>
+</body>
+
+</html>
